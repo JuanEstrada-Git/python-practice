@@ -1,15 +1,7 @@
-def remove_vowels(string):
-    result = ""
-    vowel = "aeiouAEIOU"
+phones = [ { "brand": "Apple", "model": "iPhone 13 Pro", "cost": 929, "color": "alpine green" }, { "brand": "Samsung", "model": "Galaxy S22+", "cost": 999, "color": "black" }, { "brand": "Google", "model": "Pixel 6", "cost": 599, "color": "kinda coral" }, { "brand": "Apple", "model": "iPhone 13 Pro", "cost": 929, "color": "gold" }, { "brand": "Google", "model": "Pixel 6", "cost": 599, "color": "stormy black" } ]
 
-    for i in string:
-        if i not in vowel:
-            result += i
-    return result
-    pass
+def print_models(phones):
+    for phone in phones:
+        return phone['model']
 
-
-print(remove_vowels("apple"))        #> ppl
-print(remove_vowels("Coding"))       #> Cdng
-print(remove_vowels("SUPREME"))      #> SPRM
-print(remove_vowels("AEiou"))        #> ""
+print(print_models(phones))
